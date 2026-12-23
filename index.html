@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#090a0c" />
+    <meta name="description" content="Portfolio of Jai Prannesh PN, an AI developer and student." />
+    <title>Jai Prannesh PN | AI Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="noise" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#main" aria-label="Go to home">
+        <span class="brand-mark">JP</span>
+        <span class="brand-name">jai.prannesh</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#main"><span>01</span> main</a>
+        <a class="nav-link" href="#work"><span>02</span> work</a>
+        <a class="nav-link" href="#about"><span>03</span> about</a>
+        <a class="nav-link" href="#contact"><span>04</span> contact</a>
+      </nav>
+      <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="system-data">
+          <span>TIME ON REALITY</span>
+          <time id="date">2026.12.23</time>
+        </div>
+        <div class="clock" aria-label="Current local time">
+          <time id="clock">00:00:00</time>
+          <span>UTC+05:30</span>
+        </div>
+
+        <div class="hero-content reveal">
+          <p class="eyebrow"><span class="status-dot"></span> AI developer / student / 2026</p>
+          <h1 id="hero-title">
+            <span>JAI PRANNESH</span>
+            <span class="outline">PN.</span>
+          </h1>
+          <p class="hero-description">
+            Building the bridge between<br />
+            <strong>human ideas</strong> and <strong>intelligent systems.</strong>
+          </p>
+          <a class="enter-link" href="#work">
+            <span>EXPLORE WORK</span>
+            <b>→</b>
+          </a>
+        </div>
+
+        <div class="hero-orbit reveal" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="core">
+            <img src="assets/jai-prannesh.png" alt="Jai Prannesh PN" />
+          </div>
+          <div class="node node-one"></div>
+          <div class="node node-two"></div>
+          <div class="node node-three"></div>
+        </div>
+
+        <div class="terminal-readout reveal">
+          <p><span>jai@portfolio:~$</span> ./initialize --student</p>
+          <p><i>[ OK ]</i> AI &amp; machine learning</p>
+          <p><i>[ OK ]</i> Python &amp; intelligent systems</p>
+          <p><i>[ OK ]</i> Ready to create</p>
+        </div>
+      </section>
+
+      <section class="work-section" id="work" aria-labelledby="work-title">
+        <div class="section-heading reveal">
+          <p><span>02</span> SELECTED WORK</p>
+          <h2 id="work-title">Ideas in progress<span>.</span></h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card featured reveal">
+            <div class="project-meta">
+              <span>PROJECT / 001</span>
+              <span class="status">IN DEVELOPMENT</span>
+            </div>
+            <div class="project-visual visual-one" aria-hidden="true">
+              <div class="visual-grid"></div>
+              <div class="chat-ui">
+                <div class="chat-line"></div>
+                <div class="chat-line short"></div>
+                <div class="chat-answer"></div>
+              </div>
+              <div class="ai-pulse"></div>
+            </div>
+            <div class="project-info">
+              <h3>AI Knowledge Assistant</h3>
+              <p>A RAG-powered assistant that learns from documents and answers questions with source-aware responses.</p>
+              <div class="tags"><span>Python</span><span>LLM</span><span>RAG</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-meta">
+              <span>PROJECT / 002</span>
+              <span class="status">CONCEPT</span>
+            </div>
+            <div class="project-visual visual-two" aria-hidden="true">
+              <div class="visual-grid"></div>
+              <div class="face-mesh">
+                <span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <div class="scan-line"></div>
+            </div>
+            <div class="project-info">
+              <h3>Vision Attendance System</h3>
+              <p>Real-time facial recognition for fast, secure, and automated attendance tracking.</p>
+              <div class="tags"><span>OpenCV</span><span>TensorFlow</span><span>Python</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-meta">
+              <span>PROJECT / 003</span>
+              <span class="status">PLANNED</span>
+            </div>
+            <div class="project-visual visual-three" aria-hidden="true">
+              <div class="visual-grid"></div>
+              <div class="bar-chart">
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Smart Analytics Dashboard</h3>
+              <p>An interactive forecasting dashboard that turns raw data into clear business decisions.</p>
+              <div class="tags"><span>Pandas</span><span>ML</span><span>Visualization</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-meta">
+              <span>PROJECT / 004</span>
+              <span class="status">CONCEPT</span>
+            </div>
+            <div class="project-visual visual-four" aria-hidden="true">
+              <div class="visual-grid"></div>
+              <div class="resume-sheet">
+                <b></b><i></i><i></i><i></i>
+                <em>92</em>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>AI Resume Screener</h3>
+              <p>An intelligent resume matching tool designed to rank candidates against role requirements.</p>
+              <div class="tags"><span>NLP</span><span>Python</span><span>Scikit-learn</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about-section" id="about" aria-labelledby="about-title">
+        <div class="section-heading reveal">
+          <p><span>03</span> ABOUT</p>
+        </div>
+        <div class="about-grid">
+          <h2 id="about-title" class="reveal">Curious mind.<br /><span>Building systems.</span></h2>
+          <div class="about-copy reveal">
+            <p>I am an AI student focused on machine learning, intelligent applications, and practical problem-solving. I enjoy turning complex ideas into useful systems.</p>
+            <p>My path is just beginning, and this portfolio represents the projects I am planning, learning, and actively preparing to build.</p>
+            <div class="skills">
+              <div><span>01</span><b>Python</b></div>
+              <div><span>02</span><b>Machine Learning</b></div>
+              <div><span>03</span><b>Data Science</b></div>
+              <div><span>04</span><b>Web Development</b></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="contact-inner reveal">
+          <p><span>04</span> LET'S CONNECT</p>
+          <h2 id="contact-title">Have an idea?</h2>
+          <a class="email-link" href="mailto:jaiprannesh@gmail.com">
+            jaiprannesh@gmail.com
+            <span>↗</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>© 2026 JAI PRANNESH PN</span>
+      <a href="#main">BACK TO TOP ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
